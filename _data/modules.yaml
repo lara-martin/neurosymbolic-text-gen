@@ -852,8 +852,8 @@
           url: https://aclanthology.org/2021.acl-long.565/
           authors: Elizabeth Clark, Tal August, Sofia Serrano, Nikita Haduong, Suchin Gururangan, Noah A. Smith
     -
-      title: Personas and Roleplaying
-      slides: #slides/25-12-04_roleplay.pdf
+      title: Characters, Personas, and Roleplaying
+      slides: slides/26-12-01_characters.pdf
       readings:
         -
           title: Enhancing Persona Consistency for LLMs' Role-Playing using Persona-Aware Contrastive Learning
@@ -903,12 +903,6 @@
           title: "Façade: An Experiment in Building a Fully-Realized Interactive Drama"
           authors: Michael Mateas and Andrew Stern
           url: assets/readings/Mateas_Stern-Facade.pdf    
-    -
-      title: Agent-based LLMs and Simulation
-      slides: #slides/25-11-18_characters.pdf 
-      video: 
-      length:
-      readings:    
         -
           title: Learning to Speak and Act in a Fantasy Text Adventure Game
           authors: Jack Urbanek, Angela Fan, Siddharth Karamcheti, Saachi Jain, Samuel Humeau, Emily Dinan, Tim Rocktäschel, Douwe Kiela, Arthur Szlam, Jason Weston
@@ -929,6 +923,13 @@
           title: Towards Inter-character Relationship-driven Story Generation
           authors: Anvesh Rao Vijjini, Faeze Brahman, Snigdha Chaturvedi
           url: https://aclanthology.org/2022.emnlp-main.613          
+
+    -
+      title: Agent-based LLMs and Simulation
+      slides: 
+      video: 
+      length:
+      readings:    
       
     -
       title: Module 5 Paper Presentations
