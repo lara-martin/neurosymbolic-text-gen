@@ -9,7 +9,7 @@ number: 4
 active_tab: homework
 release_date: 2026-12-01
 due_date: 2026-12-17 23:59:00EST
-poster_date: 2026-12-14
+poster_date: 2026-12-14 12:00:00EST
 room: TBD
 submission_link: https://blackboard.umbc.edu/ultra/courses/_112447_1/assessment/test/_8946681_1
 materials:
@@ -33,8 +33,8 @@ Warning: this assignment is out of date.  It may still need to be updated for th
 
 <div class="alert alert-info">
 This assignment is due on {{ page.due_date | date: "%A, %B %-d, %Y" }} before {{ page.due_date | date: "%I:%M%p" }}. <br>
-The presentation day will be on {{ page.due_date | date: "%A, %B %-d, %Y" } from 10:30am - 12:30pm in {{ page.room }}.
-Posters must be submitted by {{ page.poster_date | date: "%A, %B %-d, %Y" }} or earlier to <a href="mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu">Geoff Weiss and Skye Jonke</a>.
+The presentation day will be on {{ page.due_date | date: "%A, %B %-d, %Y" }} from 10:30am - 12:30pm in {{ page.room }}.
+Posters must be submitted by {{ page.poster_date | date: "%A, %B %-d, %Y" }} at {{ page.poster_date | date: "%I:%M%p" }} or earlier to <a href="mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu">Geoff Weiss and Skye Jonke</a>.
 </div>
 
 {% if page.materials %}
@@ -62,7 +62,7 @@ Here are the requirements for the final submission of your project. Please refer
     * You are not required to use the template at all, but make sure it's the correct size. You can also make a poster in LaTeX, if you prefer.
     * You are not allowed to make a poster using AI.
 	* If you want Dr. Martin to look at your poster before you print it, be sure to give them a couple days before you want to print it.
-* Please email your poster to [Geoff Weiss and Skye Jonke](mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu) by **{{ page.poster_date | date: "%B %-d" }}**.
+* Please email your poster to [Geoff Weiss and Skye Jonke](mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu) by **{{ page.poster_date | date: "%B %-d" }}** at {{ page.poster_date | date: "%I:%M%p" }}.
 	* Save your poster as a **pdf** before sending it to Geoff & Skye.
 	* When your poster is ready, it will be in ITE 325 by the front desk and will most likely need to be trimmed. **Please pick up your poster and trim it** before coming to the presentation day on {{ page.due_date | date: "%B %-d" }}. Please let Lara know if you can't pick the poster up during business hours (9am-5pm) so she can get it for you.	
 * In addition to emailing the poster to print, please submit the pdf on Blackboard.
