@@ -7,14 +7,17 @@ title: Final Presentation
 type: Project Milestone
 number: 4
 active_tab: homework
-release_date: 2025-12-02
-due_date: 2025-12-11 23:59:00EST
-submission_link: https://blackboard.umbc.edu/ultra/courses/_96140_1/outline/assessment/test/_7963175_1?courseId=_96140_1&gradeitemView=details
+release_date: 2026-12-01
+due_date: 2026-12-17 23:59:00EST
+poster_date: 2026-12-14
+room: TBD
+submission_link: https://blackboard.umbc.edu/ultra/courses/_112447_1/assessment/test/_8946681_1
 materials:
   -
     name: Poster Template
     url: poster-template.pptx
 ---
+
 
 <!-- Check whether the assignment is ready to release -->
 {% capture today %}{{'now' | date: '%s'}}{% endcapture %}
@@ -30,8 +33,8 @@ Warning: this assignment is out of date.  It may still need to be updated for th
 
 <div class="alert alert-info">
 This assignment is due on {{ page.due_date | date: "%A, %B %-d, %Y" }} before {{ page.due_date | date: "%I:%M%p" }}. <br>
-The presentation day will be on December 11, 2025 from 10:30am - 12:30pm in Interdisciplinary Life Sciences 116A (our regular classroom).
-Posters must be submitted by December 10th at 12pm or earlier to <a href="mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu">Geoff Weiss and Skye Jonke</a>.
+The presentation day will be on {{ page.due_date | date: "%A, %B %-d, %Y" } from 10:30am - 12:30pm in {{ page.room }}.
+Posters must be submitted by {{ page.poster_date | date: "%A, %B %-d, %Y" }} or earlier to <a href="mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu">Geoff Weiss and Skye Jonke</a>.
 </div>
 
 {% if page.materials %}
@@ -53,39 +56,47 @@ Here are the requirements for the final submission of your project. Please refer
 
 ## How will the presentation day work?
 
-### Getting Ready
+### Making the Poster
 * Posters should be size **22 x 34**. This can be 22" tall and 34" wide or vice versa.
-	* The CSEE department has generously agreed to pay for and print the posters.
-	* I have provided a Powerpoint [poster template]({{page.materials[0].url}}) for you to use. You're welcome to adapt it as much as you like except make sure to keep it 22 x 34 (or 34 x 22). It's currently set to 22 x 34.
-	* You are not required to use the template at all, but make sure it's the correct size. You can also make a poster in LaTeX, if you prefer.
+* I have provided a Powerpoint [poster template]({{page.materials[0].url}}) for you to use. You're welcome to adapt it as much as you like except make sure to keep it 22 x 34 (or 34 x 22). It's currently set to 22 x 34.
+    * You are not required to use the template at all, but make sure it's the correct size. You can also make a poster in LaTeX, if you prefer.
+    * You are not allowed to make a poster using AI.
 	* If you want Dr. Martin to look at your poster before you print it, be sure to give them a couple days before you want to print it.
-	* Please email your poster to [Geoff Weiss and Skye Jonke](mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu) by **noon** on **December 10**.
+* Please email your poster to [Geoff Weiss and Skye Jonke](mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu) by **{{ page.poster_date | date: "%B %-d" }}**.
 	* Save your poster as a **pdf** before sending it to Geoff & Skye.
-	* In addition to emailing the poster to print, please submit the pdf on Blackboard.
-	* Your poster will be ready by 5:30pm on December 10th in ITE 325 by the front desk. It will need to be trimmed. **Please pick up your poster and trim it** before coming to the presentation day on December 11th. Please let Lara know if you can't pick the poster up during business hours (9am-5pm) so she can get it for you.
+	* When your poster is ready, it will be in ITE 325 by the front desk and will most likely need to be trimmed. **Please pick up your poster and trim it** before coming to the presentation day on {{ page.due_date | date: "%B %-d" }}. Please let Lara know if you can't pick the poster up during business hours (9am-5pm) so she can get it for you.	
+* In addition to emailing the poster to print, please submit the pdf on Blackboard.
+
 	
 
-Here are some example posters from previous classes that I liked:
+Here are some example posters from previous classes for your reference:
 * [Example Poster 1](team1-poster.pdf)
 * [Example Poster 2](team3-poster.pdf)
 * [Example Poster 3](team6-poster.pdf)
-	
+
 
 ### On Presentation Day
-* Posters will be either attached to the walls or presented on easels around the room (ILSB 116A).
-* Please be in ILSB 116A on time or a bit earlier!! (10:30am on December 11th)
+* Posters will be either attached to the walls or presented on easels around the room ({{ page.room }}).
+* Please be in {{ page.room }} on time or a bit earlier to help hang your poster!! (10:30am on {{ page.due_date | date: "%B %-d" }})
 * The presentations will be open to the university, broadly, but mostly focused on CSEE folks.
 * Within your team, designate some members to be "group 1" and the rest to be in "group 2". The first half of the time group 1 will present and group 2 will walk around and look at other posters/demos. Everyone will switch halfway through so that you all get a chance to see each other's work. You don't have to tell us who is in which group; this is just to let you know what's going to happen on presentation day.
 * There will be a voting box where visitors can vote for their favorite presentation(s). The team with the most votes will get 2 points of extra credit on Milestone 4.
 * **For demo teams**: Please bring a laptop and charger, and have your demo ready to be played with.
 
+<div class="alert alert-info">
+If you do not attend presentation day, you will get 10 points off of your grade for this Milestone.
+If you have an appropriate excuse for not attending, please let me know and this may not apply, depending on your situation.
+</div>
 
 ### Poster Grading
-The posters will be graded on two main criteria:
-* __Content__: (8 points) The poster contains enough relevant information that someone can get the highlights of the project without you necessarily presenting (although you will still be presenting it).
+The posters will be graded on three main criteria:
+* __Content__: (5 points) The poster contains enough relevant information that someone can get the highlights of the project without you necessarily presenting (although you will still be presenting it).
 	* Information is written in clear language.
 	* Contains: 1) an introduction to what you did, 2) information about the methods/system, and 3) any results/discussion (for paper teams) or takeaways (for demo teams).
-* __Visuals__: (4 points) The poster contains relevant visuals without overwhelming the reader, and the text organization is nicely displayed and not too "wordy".
+* __Visuals__: (5 points) The poster contains relevant visuals without overwhelming the reader, and the text organization is nicely displayed and not too "wordy".
+* __Presentation__: (5 points) Presentation is professional & clear, and demo is mostly functional (if you have a demo).
+
+
 
 
 
@@ -97,11 +108,11 @@ The final deliverable is the demo itself and a poster. Your demo should be a com
 
 Your demo should:
 * Be able to be run by following the read-me.
-* Be posted on GitHub (or the repository site of your choice).
+* Be posted on GitHub (or the repository site of your choice). You are welcome to make this private or public. If you make it private, please add Lara and the person grading your project as contributors. Lara's GitHub username is lara-martin.
 * **Not** be edited after the deadline. We will be grading the last commit pushed before the deadline.
 
 In a separate document called `group#-supplement.pdf`, provide the
-__LLM Use Statement__: Describe exactly how you used LLMs to generate **parts of your code or content for your poster**. <a href="{{ site.baseurl }}/index.html#using-llms-or-generative-ai" aria-label="LLM course policy">Refer to the syllabus for guidance.</a> If you did not use **any** generated content, please state so.
+__LLM Use Statement__: Describe exactly how you used LLMs to generate **parts of your code or content for your read me**. <a href="{{ site.baseurl }}/index.html#using-llms-or-generative-ai" aria-label="LLM course policy">Refer to the syllabus for guidance.</a> If you did not use **any** generated content, please state so. Again, you are not allowed to generate any part of your poster.
 
 
 
@@ -118,12 +129,13 @@ Submit the following to [Blackboard]({{page.submission_link}}):
 You will get full points if you 1) include all of the material listed above and 2) incorporate the feedback you got from the previous submission.<br>
 
 
-* Poster Content - 8 points ([See description above.](#poster-grading))
-* Poster Visuals - 4 points
+* Poster Content - 5 points ([See description above.](#poster-grading))
+* Poster Visuals - 5 points
+* Poster Presentation - 5 points
 * System Diagram  - 5 points - Updated to reflect your final system. This can also be put onto your poster, if you want.
 * Minimal bugs - 5 points - Runs from beginning to end with minimal bugs (1-3 bugs, depending on the size/type of bug).
-* Complete - 10 points - The demo does what the previous milestones' architecture claim to do (within reason).
-* Read Me - 3 points - A short document explaining what your system is, what it's supposed to do, and how to setup and run your demo. Put this readme in the README.md file of your repository.
+* Complete - 5 points - The demo does what the previous milestones' architecture claim to do (within reason).
+* Read Me - 5 points - A document explaining what your system is, what it's supposed to do, and how to setup and run your demo. **All of the written documentation from the previous milestones should be in this read me.** Put the readme in the `README.md` file of your repository.
 * LLM Use Statement - 1 point
 
 
@@ -135,11 +147,12 @@ Total: 36 points
 
 The final deliverable is the paper itself and a poster. The paper will be a continuation of the same one you've been building on.
 
+<!--
 Here are some example reports from previous classes again to aid you:
 * [Example Report 1](example_report-2022-1.pdf)
 * [Example Report 2](example_report-2022-2.pdf)
 * [Example Report 3](example_report.pdf)
-
+-->
 
 
 
@@ -183,7 +196,7 @@ Your paper should have the following components, in order:
 9. __References__: Papers are cited correctly in the conference's format and are references in the main text. (Do not number this section.)
 
 In a separate document called `group#-supplement.pdf`, provide the
-__LLM Use Statement__: Describe exactly how you used LLMs to generate **parts of your paper or content for your poster**. <a href="{{ site.baseurl }}/index.html#using-llms-or-generative-ai" aria-label="LLM course policy">Refer to the syllabus for guidance.</a> If you did not use **any** generated content, please state so.
+__LLM Use Statement__: Describe exactly how you used LLMs to generate **parts of your code or content for your paper**. <a href="{{ site.baseurl }}/index.html#using-llms-or-generative-ai" aria-label="LLM course policy">Refer to the syllabus for guidance.</a> If you did not use **any** generated content, please state so. Again, you are not allowed to generate any part of your poster.
 
 
 
@@ -197,12 +210,13 @@ Submit the following to [Blackboard]({{page.submission_link}}):
 ### Grading
 <div class="alert alert-warning" markdown="1">
 
-* Poster Content - 8 points ([See description above.](#poster-grading))
-* Poster Visuals - 4 points
+* Poster Content - 5 points ([See description above.](#poster-grading))
+* Poster Visuals - 5 points
+* Poster Presentation - 5 points
 * Results - 5 points - Data is displayed in a clear format and tables/graphs are made to accompany the text.
 * Discussion - 5 points - Insights make sense and 
-* Tips Integrated - 3 points - All previous tips/recommendations were integrated or adjusted for.
-* Complete - 10 points - All sections listed above are included, paper seems cohesive, and paper is in correct format.
+* Tips Integrated - 5 points - All previous tips/recommendations were integrated or adjusted for.
+* Complete - 5 points - All sections listed above are included, paper seems cohesive, and paper is in correct format.
 * LLM Use Statement - 1 point
 
 Total: 36 points
