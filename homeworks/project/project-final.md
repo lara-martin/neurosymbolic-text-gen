@@ -79,7 +79,7 @@ Here are some example posters from previous classes for your reference:
 * Posters will be either attached to the walls or presented on easels around the room ({{ page.room }}).
 * Please be in {{ page.room }} on time or a bit earlier to help hang your poster!! (10:30am on {{ page.due_date | date: "%B %-d" }})
 * The presentations will be open to the university, broadly, but mostly focused on CSEE folks.
-* Within your team, designate some members to be "group 1" and the rest to be in "group 2". The first half of the time group 1 will present and group 2 will walk around and look at other posters/demos. Everyone will switch halfway through so that you all get a chance to see each other's work. You don't have to tell us who is in which group; this is just to let you know what's going to happen on presentation day.
+* Within your group, designate some members to present first and others to look at other posters/demos first. Everyone will switch halfway through so that you all get a chance to see each other's work.
 * There will be a voting box where visitors can vote for their favorite presentation(s). The team with the most votes will get 2 points of extra credit on Milestone 4.
 * **For demo teams**: Please bring a laptop and charger, and have your demo ready to be played with.
 
