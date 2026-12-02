@@ -33,8 +33,8 @@ Warning: this assignment is out of date.  It may still need to be updated for th
 
 <div class="alert alert-info">
 This assignment is due on {{ page.due_date | date: "%A, %B %-d, %Y" }} before {{ page.due_date | date: "%I:%M%p" }}. <br>
-The presentation day will be on {{ page.due_date | date: "%A, %B %-d, %Y" }} from 10:30am - 12:30pm in {{ page.room }}.
-Posters must be submitted by {{ page.poster_date | date: "%A, %B %-d, %Y" }} at {{ page.poster_date | date: "%I:%M%p" }} or earlier to <a href="mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu">Geoff Weiss and Skye Jonke</a>.
+The presentation day will be on {{ page.due_date | date: "%A, %B %-d, %Y" }} from 10:30am - 12:30pm in {{ page.room }}.<br>
+Posters must be submitted for printing by {{ page.poster_date | date: "%A, %B %-d, %Y" }} at {{ page.poster_date | date: "%I:%M%p" }} or earlier to <a href="mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu">Geoff Weiss and Skye Jonke</a>.
 </div>
 
 {% if page.materials %}
@@ -65,7 +65,7 @@ Here are the requirements for the final submission of your project. Please refer
 * Please email your poster to [Geoff Weiss and Skye Jonke](mailto:gweiss@csee.umbc.edu,skyejonke@umbc.edu) by **{{ page.poster_date | date: "%B %-d" }}** at {{ page.poster_date | date: "%I:%M%p" }}.
 	* Save your poster as a **pdf** before sending it to Geoff & Skye.
 	* When your poster is ready, it will be in ITE 325 by the front desk and will most likely need to be trimmed. **Please pick up your poster and trim it** before coming to the presentation day on {{ page.due_date | date: "%B %-d" }}. Please let Lara know if you can't pick the poster up during business hours (9am-5pm) so she can get it for you.	
-* In addition to emailing the poster to print, please submit the pdf on Blackboard.
+* In addition to emailing the poster to print, please submit the pdf on Blackboard. The poster pdf can be submitted by {{ page.due_date | date: "%B %-d" }}.
 
 	
 
