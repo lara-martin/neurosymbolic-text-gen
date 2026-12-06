@@ -979,14 +979,14 @@
         -
           name: Keith Soehnlein
           paper: "Large Language Models are Superpositions of All Characters: Attaining Arbitrary Role-play via Self-Alignment"
-          authors:
+          authors: Keming Lu, Bowen Yu, Chang Zhou, Jingren Zhou
           link: https://aclanthology.org/2024.acl-long.423/
           year: 2024
           slides:
         -
           name: Tirth Patel
-          paper: "Generative Personality Simulation via Theory-Informed Structured Interview"
-          authors:
+          paper: "Generative Personality Simulation via Theory-Informed Structured Interview" 
+          authors: Pengda Wang, Huiqi Zou, Han Jiang, Hanjie Chen, Tianjun Sun, Xiaoyuan Yi, Ziang Xiao, Frederick L. Oswald
           link: https://aclanthology.org/2026.eacl-long.82/
           year: 2026
           slides:
