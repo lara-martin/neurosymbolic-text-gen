@@ -10,7 +10,7 @@ active_tab: homework
 release_date: 2026-12-01
 due_date: 2026-12-17 23:59:00EST
 poster_date: 2026-12-14 12:00:00EST
-room: TBD
+room: Sondheim 108
 submission_link: https://blackboard.umbc.edu/ultra/courses/_112447_1/assessment/test/_8946681_1
 materials:
   -
